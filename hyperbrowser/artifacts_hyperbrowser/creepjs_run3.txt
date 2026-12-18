@@ -1,0 +1,227 @@
+FP ID: 25a62243906b21d571d9ede1568e6fe7f715d0174552174e709c81b8501eff07
+Fuzzy: 83fd4035572b8d47cd494bf74db8bd38ffdff0351f2c7af82825000000000000
+892.30 ms
+WebRTCaabf2c29
+host connection:
+candidate:3186580879 1 udp 2113937151 61cc68b3-bf55-4fab-b421-dc38f8c738bc.local 41850 typ host generation 0 ufrag Ctjb network-cost 999
+foundation/ip:
+type & base ip: 3186580879
+ip: 169.150.221.196
+sdp capabilities: 979f41d7
+stun connection:
+candidate:3064544370 1 udp 1677729535 169.150.221.196 41850 typ srflx raddr 0.0.0.0 rport 0 generation 0 ufrag Ctjb network-cost 999
+devices (0):
+blocked
+41.50ms
+Timezoneddf2ccaf
+Pacific Standard Time
+America, Los Angeles
+-27028656422000
+480
+19.30ms
+Intl3f3bdda9
+en-US
+July at Pacific Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+24.50ms
+Headless3198e459
+chromium: true
+50% like headless: c3361113
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial
+0:73:100:91:91
+
+1.10ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+603.00ms
+ServiceWorkerGlobalScope
+Worker761f3010
+lang/timezone:
+en-US (1 US dollar)
+America/Los_Angeles (480)
+confidence: moderate
+gpu:
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 4
+userAgentData:
+Chromium 153 (153.0.8010.52)
+Linux x86_64
+208.90ms
+WebGLf4df38cd
+images:25d5cd97
+pixels:50875bab
+params (78): 8f47f65c
+exts (64): d3e8ebec
+gpu:
+confidence: moderate
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+0.20ms
+Screene8c28309
+...screen: 1280 x 720
+....avail: 1280 x 720
+touch: false
+depth: 16|16
+viewport:
+1279
+1279
+1279
+719
+632
+632
+browser
+landscape
+landscape-primary
+1
+74.30ms
+Canvas 2d43ce10f2
+data: 218a9b11
+rendering:
+textMetrics:
+0.014635898437500001
+😀☺🤵‍♂️...✌☝☯
+177.90ms
+Fontsbd2cb56e
+load (5/51): Like undefined
+apps: unsupported
+"DejaVu Sans", "Liberation Mono", "Noto Color Emoji", KACSTOffice, Roboto
+
+0.071540624
+😀☺🤵‍♂️...⚕◼☝
+9.20ms
+DOMRectde9b3585
+elems A: 0.26037227672485364
+elems B: 0.26037227672485364
+range A: 0.26037227672485364
+range B: 0.26037227672485364
+0.07161210815429687
+😀☺🤵‍♂️...⚕◼☝
+21.60ms
+SVGRectce334114
+bBox: 0.0710953125
+char: 0.032144593811035155
+subs: 0.02084948425292969
+text: 0.02084948425292969
+0.029127153091430668
+😀☺🤵‍♂️...⚕◼☝
+103.30ms
+Audio5143c82f
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10749435425
+time: 502.59992877283
+trap: 0.2492527966678103
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+3.60ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+15.80ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+9.90ms
+CSS Media Queries1a34365a
+@media: 1ca47732
+matchMedia: 1ca47732
+touch device: unknown
+screen query: 1280 x 720
+50.90ms
+Computed Style4f8a2eb7
+keys (1404): 07928f0f
+system styles: 8d98ebe8
+1.40ms
+Math04d638bc
+results: details
+0.90ms
+Error92b51d39
+results: details
+2.10ms
+Windowa5884135
+keys (1225): details
+0.40ms
+HTMLElement2be52cf5
+keys (347): details
+12.90ms
+Navigatorc1deab6b
+properties (80): bae4afd9
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: unsupported
+userAgentData:
+Chromium 153 (153.0.8010.52)
+Linux x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 4, touch: 0
+ua parsed: Chrome 153
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+Statusfc671be0
+network:
+rtt: 100, downlink: 1.55
+effectiveType: 4g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 8GB
+[8589934592]
+memory: 2.02GB
+[2165833728]
+timing res:
+0.0999999999994543
+0.1000000000003638
+stack: 20832
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

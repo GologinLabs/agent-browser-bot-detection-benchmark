@@ -1,0 +1,229 @@
+FP ID: b520a43452418187bbefb4375b90c2f442c93ea652b9b58bb39440d4ee695e08
+Fuzzy: 03edd05dc5208eeaf4f94de16deb5704ff8802478f3c6cb83b91000000000000
+945.00 ms
+WebRTCaaefa88d
+host connection:
+candidate:2745849440 1 udp 1677732095 2406:2d40:47a2:5e08:9475:8ab7:2dca:b05f 1234 typ srflx raddr :: rport 0 generation 0 ufrag VsfC network-cost 999
+foundation/ip:
+type & base ip: 2745849440
+ip: 2406:2d40:47a2:5e08:9475:8ab7:2dca:b05f
+sdp capabilities: 979f41d7
+stun connection:
+candidate:2745849440 1 udp 1677732095 2406:2d40:47a2:5e08:9475:8ab7:2dca:b05f 1234 typ srflx raddr :: rport 0 generation 0 ufrag VsfC network-cost 999
+devices (3):
+mic, audio, webcam
+21.80ms
+Timezone1805a775
+Australian Eastern Daylight Time
+Australia, Sydney
+-27028721092000
+-660
+8.90ms
+Intlba5ea46b
+en-GB
+July at Australian Eastern Standard Time
+American English
+21 million
+next year
+0 or 1
+one
+13.30ms
+Headlessf006da0d
+chromium: true
+44% like headless: 28f22dbe
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial
+0:73:100:91:91
+
+0.50ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+848.20ms
+ServiceWorkerGlobalScope
+Workerc2926f70
+lang/timezone:
+en-US (1 US dollar)
+en-GB
+
+Australia/Sydney (-660)
+confidence: high
+gpu:
+Google Inc. (Qualcomm)
+ANGLE (Qualcomm, Adreno (TM) 619, OpenGL ES 3.2)
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 8, ram: 8
+userAgentData:
+Google Chrome 157 (157.0.8103.39)
+Linux 5.13.0 x86_64
+371.40ms
+WebGLce68c123
+images:25d5cd97
+pixels:50875bab
+params (78): 6b1edc9b
+exts (64): d3e8ebec
+gpu:
+confidence: high
+Google Inc. (Qualcomm)
+ANGLE (Qualcomm, Adreno (TM) 619, OpenGL ES 3.2)
+0.20ms
+Screenc5ae80fc
+...screen: 1536 x 864
+....avail: 1536 x 864
+touch: false
+depth: 24|24
+viewport:
+1550
+1536
+1521
+871
+777
+777
+browser
+landscape
+landscape-primary
+2.125
+56.70ms
+Canvas 2de8e19a3f
+data: 8fd1a44a
+rendering:
+textMetrics:
+0.015152102050781251
+😀☺🤵‍♂️...☝☯☑
+89.90ms
+Fonts3badd0d8
+load (8/51): Like undefined
+apps: unsupported
+"DejaVu Sans", "Gentium Book Basic", "Liberation Mono", "Noto Color Emoji", "Source Code Pro", KACSTOffice, OpenSymbol, Roboto
+
+0.06404047399999999
+😀☺🤵‍♂️...⚕◼☝
+6.20ms
+DOMRectc2e6cc50
+elems A: 0.24583372172851561
+elems B: 0.24583372172851561
+range A: 0.24583372172851561
+range B: 0.24583372172851561
+0.06410443748474122
+😀☺🤵‍♂️...⚕◼☝
+18.30ms
+SVGRectcf3effcc
+bBox: 0.07169531269073487
+char: 0.032843894958496093
+subs: 0.02084948425292969
+text: 0.02084948425292969
+0.025229796371459962
+😀☺🤵‍♂️...⚕◼☝
+62.60ms
+Audiofecd2037
+sum: 123.10972854615102
+gain: -20.672216415405273
+freq: 166094.8602294922
+time: 500.363875020299
+trap: 0.43710661434888487
+unique: 4735
+data:5a31b2f4
+copy:5a31b2f4
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+0.90ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+8.00ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+5.30ms
+CSS Media Queries6a47882a
+@media: 2c55c60d
+matchMedia: 2c55c60d
+touch device: unknown
+screen query: 1536 x 864
+15.90ms
+Computed Stylec5e433f1
+keys (1410): 2bcab075
+system styles: 8d98ebe8
+0.70ms
+Mathc43a763a
+results: details
+0.60ms
+Error92b51d39
+results: details
+1.40ms
+Window64696d60
+keys (1232): details
+0.20ms
+HTMLElement74aeac0b
+keys (369): details
+12.40ms
+Navigator01396d4c
+properties (67): 2c013548
+dnt: null
+gpc: unsupported
+lang: en-US, en-AU, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: 7717fedf
+userAgentData:
+Google Chrome 157 (157.0.8103.39)
+Linux 5.13.0 x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 8, ram: 8, touch: 5
+ua parsed: Chrome 157
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+Status1af314f5
+network:
+rtt: 450, downlink: 0.4
+effectiveType: 3g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 10GB
+[10737418240]
+memory: 4.09GB
+[4395630592]
+timing res:
+0.09999847412109375
+0.10000228881835938
+stack: 15621
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

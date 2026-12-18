@@ -1,0 +1,53 @@
+run,page,ok,value_pct,verdict,fp_id,fp_consistency,notes,latency_s,error
+0,creepjs,True,0.0,headless=100% headless_undetected=0% like_headless=50% stealth=0%,,,no trust score shown on page,4.3,
+0,browserscan,True,94.11764705882354,Robot,,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,5.2,
+0,pixelscan,True,50.0,2/4 clear; page: bot behavior detected,,,"clear_checks=2/4; observed_checks=4/4; flagged=['Webdriver', 'CDP']; detected_items=['Webdriver', 'CDP', 'NavigatorWebdriver', 'HeadlessChrome', 'AdvancedBotDetection', 'IsDevtoolOpen']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Detected(2), User Agent=Clear(5)",22.4,
+0,sannysoft,True,83.87096774193549,failed=5 passed=26,,,"User Agent
+(Old); WebDriver
+(New); WebGL Renderer; HEADCHR_UA; CHR_MEMORY",16.9,
+0,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,,"inputs=[('', 'text'), ('', 'password')] user_ok=False pw_ok=False user:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input: pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:04:24.354Z"",""error-codes"":[],'",43.6,
+0,recaptcha_v3,True,90.0,,,,"""action"": ""examples/v3scores""",8.2,
+1,creepjs,True,0.0,headless=100% headless_undetected=0% like_headless=50% stealth=0%,d75a689dc2828120cd1be910155ed63a135d8c8bf49ff43c3c97a7f92ee10268,baseline,no trust score shown on page,5.3,
+1,browserscan,True,94.11764705882354,Robot,,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,5.6,
+1,pixelscan,True,50.0,2/4 clear; page: bot behavior detected,,,"clear_checks=2/4; observed_checks=4/4; flagged=['Webdriver', 'CDP']; detected_items=['Webdriver', 'CDP', 'NavigatorWebdriver', 'HeadlessChrome', 'AdvancedBotDetection', 'IsDevtoolOpen']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Detected(2), User Agent=Clear(5)",20.7,
+1,sannysoft,True,83.87096774193549,failed=5 passed=26,,,"User Agent
+(Old); WebDriver
+(New); WebGL Renderer; HEADCHR_UA; CHR_MEMORY",12.1,
+1,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:05:57.769Z"",""error-codes"":[],'",36.2,
+1,recaptcha_v3,True,90.0,,,,"""action"": ""examples/v3scores""",13.1,
+2,creepjs,True,0.0,headless=100% headless_undetected=0% like_headless=50% stealth=0%,d75a689dc2828120cd1be910155ed63a135d8c8bf49ff43c3c97a7f92ee10268,same,no trust score shown on page,12.1,
+2,browserscan,True,94.11764705882354,Robot,,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,5.0,
+2,pixelscan,True,50.0,2/4 clear; page: bot behavior detected,,,"clear_checks=2/4; observed_checks=4/4; flagged=['Webdriver', 'CDP']; detected_items=['Webdriver', 'CDP', 'NavigatorWebdriver', 'HeadlessChrome', 'AdvancedBotDetection', 'IsDevtoolOpen']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Detected(2), User Agent=Clear(5)",19.1,
+2,sannysoft,True,83.87096774193549,failed=5 passed=26,,,"User Agent
+(Old); WebDriver
+(New); WebGL Renderer; HEADCHR_UA; CHR_MEMORY",8.1,
+2,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:07:35.998Z"",""error-codes"":[],'",37.0,
+2,recaptcha_v3,True,90.0,,,,"""action"": ""examples/v3scores""",5.3,
+3,creepjs,True,0.0,headless=100% headless_undetected=0% like_headless=50% stealth=0%,d75a689dc2828120cd1be910155ed63a135d8c8bf49ff43c3c97a7f92ee10268,same,no trust score shown on page,7.5,
+3,browserscan,True,94.11764705882354,Robot,,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,4.3,
+3,pixelscan,True,50.0,2/4 clear; page: bot behavior detected,,,"clear_checks=2/4; observed_checks=4/4; flagged=['Webdriver', 'CDP']; detected_items=['Webdriver', 'CDP', 'NavigatorWebdriver', 'HeadlessChrome', 'AdvancedBotDetection', 'IsDevtoolOpen']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Detected(2), User Agent=Clear(5)",29.0,
+3,sannysoft,True,83.87096774193549,failed=5 passed=26,,,"User Agent
+(Old); WebDriver
+(New); WebGL Renderer; HEADCHR_UA; CHR_MEMORY",20.3,
+3,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:09:19.546Z"",""error-codes"":[],'",30.0,
+3,recaptcha_v3,True,90.0,,,,"""action"": ""examples/v3scores""",4.8,
+4,creepjs,True,0.0,headless=100% headless_undetected=0% like_headless=50% stealth=0%,,,no trust score shown on page,3.1,
+4,browserscan,True,94.11764705882354,Robot,,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,6.9,
+4,pixelscan,True,50.0,2/4 clear; page: bot behavior detected,,,"clear_checks=2/4; observed_checks=4/4; flagged=['Webdriver', 'CDP']; detected_items=['Webdriver', 'CDP', 'NavigatorWebdriver', 'HeadlessChrome', 'AdvancedBotDetection', 'IsDevtoolOpen']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Detected(2), User Agent=Clear(5)",31.4,
+4,sannysoft,True,83.87096774193549,failed=5 passed=26,,,"User Agent
+(Old); WebDriver
+(New); WebGL Renderer; HEADCHR_UA; CHR_MEMORY",7.8,
+4,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:10:46.592Z"",""error-codes"":[],'",30.3,
+4,recaptcha_v3,True,90.0,,,,"""action"": ""examples/v3scores""",5.8,

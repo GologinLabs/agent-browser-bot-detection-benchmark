@@ -1,0 +1,228 @@
+FP ID: 586545d1b6732b3e5f618f31abccbfd1e861b387ea4834051059023fe9f346e6
+Fuzzy: 134f65bc6b2282c114094df04d32eda8fff5537b9b6ebefe02fb000000000000
+875.60 ms
+WebRTC8f5a6279
+host connection:
+candidate:3710357666 1 udp 2113937151 00f770be-f966-4be8-93be-8906faf23f36.local 34383 typ host generation 0 ufrag R5fE network-cost 999
+foundation/ip:
+type & base ip: 3710357666
+ip: 68.165.190.62
+sdp capabilities: 979f41d7
+stun connection:
+candidate:3747673460 1 udp 1677729535 68.165.190.62 33828 typ srflx raddr 0.0.0.0 rport 0 generation 0 ufrag R5fE network-cost 999
+devices (2):
+mic, audio
+9.00ms
+Timezoned7dab170
+Eastern Standard Time
+America, New York
+-27028667038000
+300
+6.70ms
+Intl23d22f8d
+en-US
+July at Eastern Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+6.30ms
+Headlessc84e0876
+chromium: true
+25% like headless: fafdf9d1
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial,"Segoe UI"
+0:73:100:91:91
+
+0.30ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+832.70ms
+ServiceWorkerGlobalScope
+Worker4ce90a57
+lang/timezone:
+en-US (1 US dollar)
+America/New_York (300)
+confidence: high
+gpu:
+Google Inc. (AMD)
+ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)
+userAgent:
+ua reduction
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+device:
+Windows (Win32)
+Windows 10 (64-bit)
+cores: 12, ram: 32
+userAgentData:
+Google Chrome 158 (158.0.8127.37)
+Windows 11 [19.0.0] x86_64
+76.00ms
+WebGLd6d716c3
+images:7e0db6d8
+pixels:87f0aa2b
+params (78): c77c425a
+exts (68): ac2debf1
+gpu:
+confidence: high
+Google Inc. (AMD)
+ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)
+0.00ms
+Screen9d83f24a
+...screen: 1920 x 1080
+....avail: 1920 x 1032
+touch: false
+depth: 24|24
+viewport:
+1920
+1920
+1905
+911
+824
+824
+browser
+landscape
+landscape-primary
+1
+27.80ms
+Canvas 2dc8ab20f3
+data: 8d9a010a
+rendering:
+textMetrics:
+0.010083626708984376
+😀🤵‍♂️♨...▪❣❄
+56.40ms
+Fonts260095ff
+load (12/51): Like undefined
+apps: unsupported
+"Cambria Math", "Ink Free", "Javanese Text", "Leelawadee UI", "Lucida Console", "Myanmar Text", "Nirmala UI", "Segoe Fluent Icons", "Segoe MDL2 Assets", "Segoe UI Emoji", Bahnschrift, Gadugi
+
+0.02369484
+😀👨‍👩‍👧‍👦©™◼
+2.40ms
+DOMRect1d4eb14a
+elems A: 0.24583372172851561
+elems B: 0.24583372172851561
+range A: 0.24583372172851561
+range B: 0.24583372172851561
+0.023718509063720705
+😀👨‍👩‍👧‍👦©™◼
+44.60ms
+SVGRect43f113b0
+bBox: 0.0707875
+char: 0.033860069274902344
+subs: 0.027460067749023438
+text: 0.027460067749023438
+0.010394303741455078
+😀👨‍👩‍👧‍👦©™◼
+23.30ms
+Audiod0c60a78
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10744857788
+time: 502.59992877283
+trap: 0.09737400321131562
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+0.60ms
+Speechb90bbf8e
+local (4): 66083cc6
+remote (19): 036f6dce
+lang (18): d185f3e1
+default:
+Microsoft David - English (United States) [en-US]
+0.40ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+4.20ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+3.10ms
+CSS Media Queries202401c6
+@media: ff9efd09
+matchMedia: ff9efd09
+touch device: unknown
+screen query: 1920 x 1080
+4.70ms
+Computed Style0ea7e4e5
+keys (1410): 2bcab075
+system styles: 17010a2b
+0.40ms
+Mathcf16cf40
+results: details
+0.10ms
+Error92b51d39
+results: details
+0.70ms
+Window939f3116
+keys (1240): details
+0.20ms
+HTMLElement6851d566
+keys (370): details
+6.10ms
+Navigatord8d307bc
+properties (71): f54ff6ff
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: 0780dd68
+userAgentData:
+Google Chrome 158 (158.0.8127.37)
+Windows 11 [19.0.0] x86_64
+device:
+Windows (Win32)
+Windows 10 (64-bit)
+cores: 12, ram: 32, touch: 0, bluetooth
+ua parsed: Chrome 158
+userAgent:
+ua reduction
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+appVersion:
+5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Statusfb673fe2
+network:
+rtt: 100, downlink: 1.35
+effectiveType: 4g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 10GB
+[10737418240]
+memory: 4.09GB
+[4395630592]
+timing res:
+0.09999999999126885
+0.10000000000582077
+stack: 17849
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

@@ -1,0 +1,210 @@
+FP ID: Computing...
+Fuzzy: 83bf30e2c62c8c89c49942ea4d0f2d98fff568ccaf0c4af89f15000000000000
+767.10 ms
+WebRTC
+host connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+foundation/ip:
+0000000000
+000.000.000.000
+capabilities:
+stun connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+devices (0):
+mic, audio, webcam
+19.80ms
+Timezoneaeaa9c59
+Coordinated Universal Time
+UTC
+-27028684800000
+0
+8.70ms
+Intl3ba47749
+en-US
+July at Coordinated Universal Time
+American English
+21 million
+next year
+0 or 1
+one
+13.10ms
+Headless643948a0
+chromium: true
+50% like headless: c3361113
+100% headless: 44172120
+0% stealth: 0c019315
+platform hints:
+Arial
+0:73:100:91:91
+
+0.70ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+551.70ms
+ServiceWorkerGlobalScope
+Worker39a1ca0f
+lang/timezone:
+en-US (1 US dollar)
+UTC (0)
+confidence: moderate
+gpu:
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+userAgent:
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 8
+userAgentData:
+Chromium 159 (159.0.8154.6)
+Linux x86_64
+169.30ms
+WebGLb818655a
+images:25d5cd97
+pixels:50875bab
+params (78): 499341de
+exts (65): 1f8bf7ca
+gpu:
+confidence: moderate
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+0.20ms
+Screen5ccbceb6
+...screen: 1920 x 1080
+....avail: 1920 x 1080
+touch: false
+depth: 24|24
+viewport:
+945
+800
+800
+1060
+600
+600
+browser
+landscape
+portrait-primary
+1
+81.70ms
+Canvas 2deeb3a6ec
+data: 9647da1d
+rendering:
+textMetrics:
+0.02052348770141602
+😀☺🤵‍♂️...☝☯🅰
+217.20ms
+Fonts83499434
+load (4/51): Like undefined
+apps: unsupported
+"DejaVu Sans", "Liberation Mono", KACSTOffice, Roboto
+
+0.11256143399999999
+😀☺🤵‍♂️...◼☝🅰
+3.60ms
+DOMRect3155ad52
+elems A: 0.26037227672485364
+elems B: 0.26037227672485364
+range A: 0.26037227672485364
+range B: 0.26037227672485364
+0.11267387374877931
+😀☺🤵‍♂️...◼☝🅰
+17.80ms
+SVGRect318b4b85
+bBox: 0.09217783203125
+char: 0.032144593811035155
+subs: 0.02084948425292969
+text: 0.02084948425292969
+0.046398805160522465
+😀☺🤵‍♂️...◼☝🅰
+69.60ms
+Audio7d6ffa37
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10746383667
+time: 502.59992877283
+trap: 0.1501609469248567
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+0.90ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+8.00ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+6.80ms
+CSS Media Queries82b4443b
+@media: e879c8b5
+matchMedia: e879c8b5
+touch device: unknown
+screen query: 1920 x 1080
+31.30ms
+Computed Stylec5e433f1
+keys (1410): 2bcab075
+system styles: 8d98ebe8
+0.70ms
+Math0e6163f8
+results: details
+2.40ms
+Error92b51d39
+results: details
+1.80ms
+Windowc15678ec
+keys (1231): details
+0.20ms
+HTMLElement6851d566
+keys (370): details
+11.20ms
+Navigator595a4468
+properties (69): 08805b8d
+dnt: null
+gpc: false
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: unsupported
+userAgentData:
+Chromium 159 (159.0.8154.6)
+Linux x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 8, touch: 0
+ua parsed: Chrome 159
+userAgent:
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+Status
+network:
+battery:
+available:
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

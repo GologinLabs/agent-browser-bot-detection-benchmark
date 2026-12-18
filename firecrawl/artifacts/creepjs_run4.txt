@@ -1,0 +1,222 @@
+FP ID: 6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301
+Fuzzy: 23fff22fcb22854894094af24d2b6d38fff5e0bbbfcc89f80bf9000000000000
+448.10 ms
+WebRTC015877d8
+host connection:
+candidate:1599477769 1 udp 2113937151 0fcd9a02-4e8f-479c-9e0d-2d3ef991aed9.local 38237 typ host generation 0 ufrag Qx1T network-cost 999
+foundation/ip:
+type & base ip: 1599477769
+blocked
+sdp capabilities: 979f41d7
+stun connection:
+blocked
+devices (1):
+audio
+8.90ms
+Timezoned7dab170
+Eastern Standard Time
+America, New York
+-27028667038000
+300
+6.60ms
+Intl23d22f8d
+en-US
+July at Eastern Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+5.50ms
+Headless9d440c0a
+chromium: true
+50% like headless: 70d86f07
+33% headless: a427e0b8
+0% stealth: 295d4148
+platform hints:
+Arial
+0:73:100:91:91
+
+1.40ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+118.30ms
+ServiceWorkerGlobalScope
+Workerdaeb3459
+lang/timezone:
+en-US (1 US dollar)
+America/New_York (300)
+gpu:
+unsupported
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 2, ram: 4
+userAgentData:
+Google Chrome 158 (158.0.8127.88)
+Linux x86_64
+WebGL
+images: blocked
+pixels: blocked
+params (0): blocked
+exts (0): blocked
+gpu:
+blocked
+0.00ms
+Screen5ccbceb6
+...screen: 1920 x 1080
+....avail: 1920 x 1080
+touch: false
+depth: 24|24
+viewport:
+1920
+1920
+1905
+1080
+993
+993
+browser
+landscape
+landscape-primary
+1
+21.60ms
+Canvas 2d942075aa
+data: dbde59f8
+rendering:
+textMetrics:
+0.014635898437500001
+😀☺🤵‍♂️...✌☝☯
+50.30ms
+Fonts028d0033
+load (10/51): Like undefined
+apps: unsupported
+"DejaVu Sans", "Liberation Mono", "Noto Color Emoji", "Noto Sans Canadian Aboriginal Regular", "Noto Sans Gunjala Gondi Regular", "Noto Sans Masaram Gondi Regular", "Noto Serif Yezidi Regular", Arimo, Cousine, Roboto
+
+0.071540624
+😀☺🤵‍♂️...⚕◼☝
+3.80ms
+DOMRectd6552bf8
+elems A: 0.24583372172851561
+elems B: 0.24583372172851561
+range A: 0.24583372172851561
+range B: 0.24583372172851561
+0.07161210815429687
+😀☺🤵‍♂️...⚕◼☝
+6.40ms
+SVGRectce334114
+bBox: 0.0710953125
+char: 0.032144593811035155
+subs: 0.02084948425292969
+text: 0.02084948425292969
+0.029127153091430668
+😀☺🤵‍♂️...⚕◼☝
+31.90ms
+Audio5143c82f
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10749435425
+time: 502.59992877283
+trap: 0.5189913255731778
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+1.30ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+3.70ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+1.80ms
+CSS Media Queries202401c6
+@media: ff9efd09
+matchMedia: ff9efd09
+touch device: unknown
+screen query: 1920 x 1080
+10.40ms
+Computed Stylec5e433f1
+keys (1410): 2bcab075
+system styles: 8d98ebe8
+0.30ms
+Mathc43a763a
+results: details
+0.10ms
+Error92b51d39
+results: details
+0.70ms
+Window3b24e31e
+keys (1232): details
+0.10ms
+HTMLElement6851d566
+keys (370): details
+4.50ms
+Navigator6a8f4a2d
+properties (68): 0721a7cb
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: unsupported
+userAgentData:
+Google Chrome 158 (158.0.8127.88)
+Linux x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 2, ram: 4, touch: 0
+ua parsed: Chrome 158
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Status2e290adc
+network:
+rtt: 100, downlink: 1.35
+effectiveType: 4g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 4GB
+[4294967296]
+memory: 2.02GB
+[2166620160]
+timing res:
+0.0999999999994543
+0.1000000000003638
+stack: 17841
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

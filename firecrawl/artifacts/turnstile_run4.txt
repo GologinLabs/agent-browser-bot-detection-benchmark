@@ -1,0 +1,3 @@
+inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{"challenge_ts":"2026-12-07T08:53:48.553Z","error-codes":[],'

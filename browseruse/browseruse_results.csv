@@ -1,0 +1,45 @@
+run,page,ok,value_pct,verdict,fp_id,notes,latency_s,error
+0,creepjs,True,100.0,headless=0% headless_undetected=100% like_headless=31% stealth=0%,0560d46f67dcc7e2f23009e85f6f4311d0de95ddfac663eb3aec222a3e621843,no trust score shown on page,4.3,
+0,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,4.5,
+0,pixelscan,True,100.0,4/4 clear; page: bot behavior detected,,"clear_checks=4/4; observed_checks=4/4; flagged=[]; detected_items=[]; Navigator=Clear(73), Webdriver=Clear(37), CDP=Clear(2), User Agent=Clear(5)",18.5,
+0,sannysoft,True,100.0,failed=0 passed=31,,,15.2,
+0,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:19:39.410Z"",""error-codes"":[],'",30.1,
+0,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",6.6,
+1,creepjs,True,100.0,headless=0% headless_undetected=100% like_headless=31% stealth=0%,8f8bbbafcfa7fc1724587fe59b361d5533a9ea41f0bd0cf392485f3442589e6a,no trust score shown on page,3.4,
+1,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,2.7,
+1,pixelscan,True,100.0,4/4 clear; page: bot behavior detected,,"clear_checks=4/4; observed_checks=4/4; flagged=[]; detected_items=[]; Navigator=Clear(73), Webdriver=Clear(37), CDP=Clear(2), User Agent=Clear(5)",17.1,
+1,sannysoft,True,100.0,failed=0 passed=31,,,8.1,
+1,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:20:50.962Z"",""error-codes"":[],'",30.2,
+1,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",2.8,
+2,creepjs,True,100.0,headless=0% headless_undetected=100% like_headless=25% stealth=0%,586545d1b6732b3e5f618f31abccbfd1e861b387ea4834051059023fe9f346e6,no trust score shown on page,3.2,
+2,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,3.0,
+2,pixelscan,True,100.0,4/4 clear; page: bot behavior detected,,"clear_checks=4/4; observed_checks=4/4; flagged=[]; detected_items=[]; Navigator=Clear(73), Webdriver=Clear(37), CDP=Clear(2), User Agent=Clear(5)",17.3,
+2,sannysoft,True,100.0,failed=0 passed=31,,,9.8,
+2,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=False pw_ok=False user:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input: pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:22:21.278Z"",""error-codes"":[],'",51.9,
+2,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",6.4,
+3,creepjs,True,100.0,headless=0% headless_undetected=100% like_headless=25% stealth=0%,c357cb5d525165a3243f22a1ad63df0a4d9ebd658a81de77d96cdee7bc4b4b68,no trust score shown on page,3.9,
+3,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,13.2,
+3,pixelscan,True,100.0,4/4 clear; page: bot behavior detected,,"clear_checks=4/4; observed_checks=4/4; flagged=[]; detected_items=[]; Navigator=Clear(73), Webdriver=Clear(37), CDP=Clear(2), User Agent=Clear(5)",17.4,
+3,sannysoft,True,100.0,failed=0 passed=31,,,9.5,
+3,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=False pw_ok=False user:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input: pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:23:58.093Z"",""error-codes"":[],'",42.2,
+3,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",5.7,
+4,creepjs,True,100.0,headless=0% headless_undetected=100% like_headless=25% stealth=0%,ab90b6d496bb6c8df7fdcb6292fd63a44af4c0cbc895dc31afcc8475247cbdd7,no trust score shown on page,2.8,
+4,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,2.3,
+4,pixelscan,True,100.0,4/4 clear; page: bot behavior detected,,"clear_checks=4/4; observed_checks=4/4; flagged=[]; detected_items=[]; Navigator=Clear(73), Webdriver=Clear(37), CDP=Clear(2), User Agent=Clear(5)",18.9,
+4,sannysoft,True,100.0,failed=0 passed=31,,,15.0,
+4,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:Locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator(""input[ | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=False needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:25:17.546Z"",""error-codes"":[],'",31.9,
+4,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",6.9,

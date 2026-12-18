@@ -1,0 +1,228 @@
+FP ID: 0560d46f67dcc7e2f23009e85f6f4311d0de95ddfac663eb3aec222a3e621843
+Fuzzy: 937295b4ed226f94c409445642d5f995ff4344cbe26595ff05f7000000000000
+887.50 ms
+WebRTC9bc28d3e
+host connection:
+candidate:2574968823 1 udp 2113937151 12ac3d7d-0353-494e-b44e-28f19a79673a.local 43329 typ host generation 0 ufrag VBCQ network-cost 999
+foundation/ip:
+type & base ip: 2574968823
+ip: 66.93.140.52
+sdp capabilities: 979f41d7
+stun connection:
+candidate:2043412766 1 udp 1677729535 66.93.140.52 44514 typ srflx raddr 0.0.0.0 rport 0 generation 0 ufrag VBCQ network-cost 999
+devices (3):
+mic, audio, webcam
+8.40ms
+Timezoned7dab170
+Eastern Standard Time
+America, New York
+-27028667038000
+300
+3.90ms
+Intl23d22f8d
+en-US
+July at Eastern Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+7.60ms
+Headless82e0ca71
+chromium: true
+31% like headless: 7a8c8814
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial
+9:82:91:100:82
+
+0.30ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+845.00ms
+ServiceWorkerGlobalScope
+Workeracac8650
+lang/timezone:
+en-US (1 US dollar)
+America/New_York (300)
+confidence: high
+gpu:
+Google Inc. (Apple)
+ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)
+userAgent:
+ua reduction
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+device:
+Mac (MacIntel)
+macOS Catalina
+cores: 14, ram: 16
+userAgentData:
+Google Chrome 158 (158.0.8127.36)
+macOS 27.0.0 arm_64
+80.40ms
+WebGLac1075dc
+images:7e0db6d8
+pixels:87f0aa2b
+params (78): 047e8f15
+exts (76): 8036f165
+gpu:
+confidence: high
+Google Inc. (Apple)
+ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)
+0.00ms
+Screen7be83641
+...screen: 1512 x 982
+....avail: 1512 x 944
+touch: false
+depth: 30|30
+viewport:
+1512
+1512
+1497
+857
+770
+770
+browser
+landscape
+landscape-primary
+2
+21.70ms
+Canvas 2de52622cb
+data: 020260a5
+rendering:
+textMetrics:
+0.025576047327220443
+😀☺♨...☑✴🅰
+43.40ms
+Fontsf3deec1f
+load (18/51): Like undefined
+apps: unsupported
+"American Typewriter Semibold", "Apple SD Gothic Neo ExtraBold", "Futura Bold", "Helvetica Neue", "InaiMathi Bold", "Kohinoor Devanagari Medium", "MuktaMahee Regular", "Noto Sans Canadian Aboriginal Regular", "Noto Sans Gunjala Gondi Regular", "Noto Sans Masaram Gondi Regular", "Noto Serif Yezidi Regular", "PingFang HK Light", "STIX Two Math Regular", "STIX Two Text Regular", "SignPainter-HouseScript Semibold", Galvji, Geneva, Luminari
+
+0.18122557100000006
+😀☺♨...☯☑✴
+2.30ms
+DOMRect1696a2de
+elems A: 0.2458517208105469
+elems B: 0.2458517208105469
+range A: 0.2458517208105469
+range B: 0.2458517208105469
+0.1814066000366211
+😀☺♨...☯☑✴
+5.40ms
+SVGRect36655075
+bBox: 0.06601697998046875
+char: 0.030595361328125
+subs: 0.01999955291748047
+text: 0.01999955291748047
+0.06961428535461427
+😀☺☸...☯☑✴
+20.20ms
+Audio431d402e
+sum: 124.0434748024636
+gain: -20.538288116455078
+freq: 164534.59995269775
+time: 502.59992959922965
+trap: 0.5099651263839977
+unique: 4736
+data:cb1c4c5a
+copy:cb1c4c5a
+values: dfc44fc6
+1.50ms
+Speechb5cb15ee
+local (191): d1898de2
+remote (19): 036f6dce
+lang (47): f53c0ce9
+default:
+Samantha [en-US]
+0.40ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+4.80ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: 7b0f6cfa (v113-115)
+2.60ms
+CSS Media Queries41cccaa5
+@media: d53bde23
+matchMedia: d53bde23
+touch device: unknown
+screen query: 1512 x 982
+5.00ms
+Computed Stylec0582d4e
+keys (1410): 2bcab075
+system styles: ee3fd714
+0.30ms
+Mathcf16cf40
+results: details
+0.20ms
+Error92b51d39
+results: details
+0.90ms
+Window29803492
+keys (1241): details
+0.20ms
+HTMLElement6851d566
+keys (370): details
+5.00ms
+Navigator8c93554d
+properties (71): f54ff6ff
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: c98d173b
+userAgentData:
+Google Chrome 158 (158.0.8127.36)
+macOS 27.0.0 arm_64
+device:
+Mac (MacIntel)
+macOS Catalina
+cores: 14, ram: 16, touch: 0, bluetooth
+ua parsed: Chrome 158
+userAgent:
+ua reduction
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+appVersion:
+5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Statusfb673fe2
+network:
+rtt: 100, downlink: 1.35
+effectiveType: 4g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 10GB
+[10737418240]
+memory: 4.09GB
+[4395630592]
+timing res:
+0.09999999999126885
+0.10000000000582077
+stack: 10412
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

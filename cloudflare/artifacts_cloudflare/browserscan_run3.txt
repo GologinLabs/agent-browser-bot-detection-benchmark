@@ -1,0 +1,285 @@
+Sign In
+Home
+>
+Bot Detection
+Test Results:
+Robot
+Webdriver
+User-Agent
+CDP
+Navigator
+Browser bot detection guide
+
+BrowserScan detects automated activities on scripts or browsers. It analyzes various browser properties to determine whether the browser environment is controlled by a robot. Various human-machine verification products such as Cloudflare Turnstile and Google reCAPTCHA include this aspect of detection, which is usually divided into three categories:
+
+Normal bots - usually bots belonging to well-known search engines (Google, Bing, Baidu). It crawls websites to create a searchable index of content. A good bot can also be a monitoring or uptime checking tool.
+Malicious bots - Usually automated tools like Selenium, Puppeteer, Playwright or anything that pretends to be a good search bot. It can take over accounts, submit spam, steal passwords, scrape data, waste resources, and more.Discord bots.
+No bots detected - the visitor could be a human using a regular browser.
+Identification and bot detection
+
+The combination of fingerprinting and bot detection gives you a powerful tool to protect against online fraud and produces the best results when used together.
+
+WebDriver
+Robot
+WebDriver Advance
+Normal
+Selenium
+Normal
+NightmareJS
+Normal
+PhantomJS
+Normal
+Awesomium
+Normal
+Cef
+Normal
+CefSharp
+Normal
+Coaches
+Normal
+FMiner
+Normal
+Born
+Normal
+Phantomas
+Normal
+Rhino
+Normal
+Webdriverio
+Normal
+Headless Chrome
+Normal
+Chrome DevTools Protocol Detection
+
+Detectable use of developer tools to simulate browsers or control them via related developer protocols.
+
+CDP
+Normal
+Dev Tool
+Normal
+Native Navigator
+
+Detect whether the Navigator is deceptive. Some browser plug-ins or robots will modify key attributes to achieve deception.
+
+vendorSub
+productSub
+20030107
+vendor
+Google Inc.
+maxTouchPoints
+0
+scheduling
+"[object Scheduling]"
+userActivation
+"[object UserActivation]"
+geolocation
+"[object Geolocation]"
+doNotTrack
+webkitTemporaryStorage
+"[object DeprecatedStorageQuota]"
+webkitPersistentStorage
+"[object DeprecatedStorageQuota]"
+windowControlsOverlay
+"[object WindowControlsOverlay]"
+hardwareConcurrency
+4
+cookieEnabled
+true
+appCodeName
+Mozilla
+appName
+Netscape
+appVersion
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36
+platform
+Linux x86_64
+product
+Gecko
+userAgent
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36
+language
+en-US
+languages
+[ "en-US" ]
+onLine
+true
+webdriver
+true
+plugins
+"[object PluginArray]"
+mimeTypes
+"[object MimeTypeArray]"
+pdfViewerEnabled
+true
+connection
+"[object NetworkInformation]"
+getGamepads
+function getGamepads() { [native code] }
+javaEnabled
+function javaEnabled() { [native code] }
+sendBeacon
+function sendBeacon() { [native code] }
+vibrate
+function vibrate() { [native code] }
+constructor
+function Navigator() { [native code] }
+cpuPerformance
+2
+deprecatedRunAdAuctionEnforcesKAnonymity
+false
+protectedAudience
+"[object ProtectedAudience]"
+clipboard
+"[object Clipboard]"
+credentials
+"[object CredentialsContainer]"
+keyboard
+"[object Keyboard]"
+managed
+"[object NavigatorManagedData]"
+mediaDevices
+"[object MediaDevices]"
+serviceWorker
+"[object ServiceWorkerContainer]"
+virtualKeyboard
+"[object VirtualKeyboard]"
+wakeLock
+"[object WakeLock]"
+deviceMemory
+2
+userAgentData
+{ "brands": [ { "brand": "Not?A_Brand", "version": "24" }, { "brand": "Chromium", "version": "152" } ], "mobile": false, "platform": "Linux" }
+locks
+"[object LockManager]"
+storage
+"[object StorageManager]"
+gpu
+"[object GPU]"
+login
+"[object NavigatorLogin]"
+ink
+"[object Ink]"
+mediaCapabilities
+"[object MediaCapabilities]"
+permissions
+"[object Permissions]"
+devicePosture
+"[object DevicePosture]"
+hid
+"[object HID]"
+mediaSession
+"[object MediaSession]"
+presentation
+"[object Presentation]"
+serial
+"[object Serial]"
+storageBuckets
+"[object StorageBucketManager]"
+adAuctionComponents
+function adAuctionComponents() { [native code] }
+runAdAuction
+function runAdAuction() { [native code] }
+canLoadAdAuctionFencedFrame
+function canLoadAdAuctionFencedFrame() { [native code] }
+clearAppBadge
+function clearAppBadge() { [native code] }
+getBattery
+function getBattery() { [native code] }
+getUserMedia
+function getUserMedia() { [native code] }
+requestMIDIAccess
+function requestMIDIAccess() { [native code] }
+requestMediaKeySystemAccess
+function requestMediaKeySystemAccess() { [native code] }
+setAppBadge
+function setAppBadge() { [native code] }
+webkitGetUserMedia
+function webkitGetUserMedia() { [native code] }
+clearOriginJoinedAdInterestGroups
+function clearOriginJoinedAdInterestGroups() { [native code] }
+createAuctionNonce
+function createAuctionNonce() { [native code] }
+joinAdInterestGroup
+function joinAdInterestGroup() { [native code] }
+leaveAdInterestGroup
+function leaveAdInterestGroup() { [native code] }
+updateAdInterestGroups
+function updateAdInterestGroups() { [native code] }
+deprecatedReplaceInURN
+function deprecatedReplaceInURN() { [native code] }
+deprecatedURNToURL
+function deprecatedURNToURL() { [native code] }
+getInstalledRelatedApps
+function getInstalledRelatedApps() { [native code] }
+getInterestGroupAdAuctionData
+function getInterestGroupAdAuctionData() { [native code] }
+registerProtocolHandler
+function registerProtocolHandler() { [native code] }
+unregisterProtocolHandler
+function unregisterProtocolHandler() { [native code] }
+__defineGetter__
+function __defineGetter__() { [native code] }
+__defineSetter__
+function __defineSetter__() { [native code] }
+__lookupGetter__
+function __lookupGetter__() { [native code] }
+__lookupSetter__
+function __lookupSetter__() { [native code] }
+isPrototypeOf
+function isPrototypeOf() { [native code] }
+propertyIsEnumerable
+function propertyIsEnumerable() { [native code] }
+toString
+function toString() { [native code] }
+valueOf
+function valueOf() { [native code] }
+toLocaleString
+function toLocaleString() { [native code] }
+What is webdriver
+
+WebDriver is a tool for automating browser operations. It provides a programming interface that allows developers to write scripts in various programming languages (such as Java, Python, C#, etc.) to automatically perform browser operations such as opening web pages, clicking buttons, filling out forms, etc.
+
+Control: WebDriver can control the browser and perform various user actions. For example, it can tell the browser to open a specific URL or click a button.
+Interaction: WebDriver can interact with web pages through the browser. For example, it can read the HTML source code of a web page, or inspect specific elements on the page.
+Simulation: WebDriver can simulate user actions. For example, it can simulate mouse clicks, keyboard input, and other operations.
+
+WebDriver is a W3C standard, which means that all major browsers (such as Chrome, Firefox, Safari, and Edge) provide support for WebDriver. Each browser has its own WebDriver implementation (for example, Chrome has ChromeDriver and Firefox has GeckoDriver), but they all follow the same set of APIs, which allows developers to control different browsers with the same set of code.
+
+What is webdriver and how it relates to Selenium, NightmareJS, PhantomJS, Awesomium, Cef, CefSharp, Coachjs, FMiner, Geb, Phantomas, Rhino, Webdriverio, Headless Chrome, etc.
+How human-machine authentication like Cloudflare Turnstile, Google reCAPTCHA detect the operation of automated tools such as webdriver
+How to avoid detection by human-machine verification system using WebDriver and other automation tools
+More resources
+blog
+Browser Fingerprint
+Proxies
+Anti-detection Browser
+Affiliate Marketing
+Practical Tutorial
+Practical Tools
+Social Media
+E-commerce
+Partners
+More Tools
+Media Devices
+Kernel detection
+UserAgent Parse
+Internet Speed Test
+IP address lookup
+Cookie Converter
+Port Scanner
+Bot Detection
+Plugin Detection
+Get 2FA Code
+DNS Leak Test
+WebRTC leak Test
+HTTP2/SSL/TLS Test
+Currency Converter
+Client Hints
+WebGPU Browser Report
+Gyroscope Visualizer
+Time zone detection
+Password Generator
+Release Notes
+1.4.1.0
+
+Copyright© BrowserScan | Privacy Policy

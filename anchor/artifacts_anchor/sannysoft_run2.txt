@@ -1,0 +1,174 @@
+Intoli.com tests + additions
+Test Name	Result
+User Agent
+(Old)
+	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+WebDriver
+(New)
+	missing (passed)
+WebDriver Advanced	passed
+Chrome
+(New)
+	present (passed)
+Permissions
+(New)
+	prompt
+Plugins Length
+(Old)
+	0
+Plugins is of type PluginArray	failed
+Languages
+(Old)
+	en-US,en
+WebGL Vendor	Canvas has no webgl context
+WebGL Renderer	Canvas has no webgl context
+Broken Image Dimensions	16x16
+Fingerprint Scanner tests
+PHANTOM_UA	ok	
+{
+     "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+}
+
+PHANTOM_PROPERTIES	ok	
+{
+     "attributesFound": [
+          false,
+          false,
+          false
+     ]
+}
+
+PHANTOM_ETSL	ok	
+{
+     "etsl": 33
+}
+
+PHANTOM_LANGUAGE	ok	
+{
+     "languages": [
+          "en-US",
+          "en"
+     ]
+}
+
+PHANTOM_WEBSOCKET	ok	
+{}
+
+MQ_SCREEN	ok	
+{}
+
+PHANTOM_OVERFLOW	ok	
+{
+     "depth": 13343,
+     "errorMessage": "Maximum call stack size exceeded",
+     "errorName": "RangeError",
+     "errorStacklength": 894
+}
+
+PHANTOM_WINDOW_HEIGHT	ok	
+{
+     "wInnerHeight": 900,
+     "wOuterHeight": 987,
+     "wOuterWidth": 1440,
+     "wInnerWidth": 1440,
+     "wScreenX": 0,
+     "wPageXOffset": 0,
+     "wPageYOffset": 0,
+     "cWidth": 1409,
+     "cHeight": 1579,
+     "sWidth": 1448,
+     "sHeight": 1031,
+     "sAvailWidth": 1448,
+     "sAvailHeight": 1031,
+     "sColorDepth": 24,
+     "sPixelDepth": 24,
+     "wDevicePixelRatio": 1
+}
+
+HEADCHR_UA	ok	
+{
+     "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+}
+
+HEADCHR_CHROME_OBJ	ok	
+{}
+
+HEADCHR_PERMISSIONS	ok	
+{}
+
+HEADCHR_PLUGINS	WARN	
+{
+     "plugins": []
+}
+
+HEADCHR_IFRAME	ok	
+{}
+
+CHR_DEBUG_TOOLS	ok	
+{}
+
+SELENIUM_DRIVER	ok	
+{
+     "attributesFound": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+     ]
+}
+
+CHR_BATTERY	ok	
+{}
+
+CHR_MEMORY	ok	
+{}
+
+TRANSPARENT_PIXEL	ok	
+{
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "3": 0
+}
+
+SEQUENTUM	ok	
+{}
+
+VIDEO_CODECS	WARN	
+{
+     "h264": ""
+}
+Some details
+navigator.cookieEnabled	true
+navigator.doNotTrack	null
+navigator.msDoNotTrack	undefined
+navigator.sendBeacon	
+navigator.cookieEnabled	true
+navigator.userAgent	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+navigator.appName	Netscape
+navigator.vendor	Google Inc.
+navigator.appCodeName	Mozilla
+navigator.getUserMedia	
+navigator.sayswho	undefined
+navigator.javaEnabled	false
+navigator.plugins	{}
+screen.width	1448
+screen.height	1031
+screen.colorDepth	24
+navigator.language	en-US
+navigator.loadPurpose	undefined
+navigator.platform	Linux x86_64
+na

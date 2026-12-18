@@ -1,0 +1,212 @@
+FP ID: Computing...
+Fuzzy: 633f104ac42968aad4494ac24d1d6d38ff115e051f3c09f82df0000000000000
+606.20 ms
+WebRTC
+host connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+foundation/ip:
+0000000000
+000.000.000.000
+capabilities:
+stun connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+devices (0):
+mic, audio, webcam
+5.00ms
+Timezoneddf2ccaf
+Pacific Standard Time
+America, Los Angeles
+-27028656422000
+480
+8.50ms
+Intl3f3bdda9
+en-US
+July at Pacific Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+7.90ms
+Headlessf9872c60
+chromium: true
+44% like headless: 28f22dbe
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial
+9:82:91:100:82
+
+0.60ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+463.50ms
+ServiceWorkerGlobalScope
+Workerfc05c72f
+lang/timezone:
+en-US (1 US dollar)
+America/Los_Angeles (480)
+confidence: high
+gpu:
+Google Inc. (Intel)
+ANGLE (Intel, Mesa Intel(R) UHD Graphics 630 (CFL GT2), OpenGL 4.6)
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 2, ram: 8
+userAgentData:
+Google Chrome 158 (158.0.8127.108)
+Linux x86_64
+98.70ms
+WebGLb1078719
+images:25d5cd97
+pixels:50875bab
+params (78): f73491ac
+exts (65): 1f8bf7ca
+gpu:
+confidence: high
+Google Inc. (Intel)
+ANGLE (Intel, Mesa Intel(R) UHD Graphics 630 (CFL GT2), OpenGL 4.6)
+0.10ms
+Screencfa69aca
+...screen: 2560 x 1600
+....avail: 2560 x 1600
+touch: false
+depth: 24|24
+viewport:
+2560
+2560
+2545
+1528
+1440
+1440
+browser
+landscape
+landscape-primary
+1
+34.00ms
+Canvas 2d9420974f
+data: dbde59f8
+rendering:
+textMetrics:
+0.0028928125000000004
+😀☺⁉©®™♀♂▪
+83.70ms
+Fonts633b3dc7
+load (8/51): Like undefined
+apps: unsupported
+"Liberation Mono", "Noto Color Emoji", "Noto Sans Canadian Aboriginal Regular", "Noto Sans Gunjala Gondi Regular", "Noto Sans Masaram Gondi Regular", "Noto Serif Yezidi Regular", KACSTOffice, Roboto
+
+0.02376609
+😀☺⁉©®™
+3.00ms
+DOMRect2b6c25d5
+elems A: 0.24583372172851561
+elems B: 0.24583372172851561
+range A: 0.24583372172851561
+range B: 0.24583372172851561
+0.02378983940124512
+😀☺⁉©®™
+11.00ms
+SVGRecta713cab7
+bBox: 0.0672000015258789
+char: 0.03627015991210938
+subs: 0.024975050354003905
+text: 0.024975050354003905
+0.009552956848144532
+😀☺⁉©®™
+36.40ms
+Audio5143c82f
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10749435425
+time: 502.59992877283
+trap: 0.7387120769150144
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+1.60ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+4.80ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: 7b0f6cfa (v113-115)
+5.00ms
+CSS Media Queries8d327a9c
+@media: 44cee7d7
+matchMedia: 44cee7d7
+touch device: unknown
+screen query: 2560 x 1600
+13.50ms
+Computed Stylec5e433f1
+keys (1410): 2bcab075
+system styles: 8d98ebe8
+0.50ms
+Mathc43a763a
+results: details
+0.50ms
+Error92b51d39
+results: details
+0.60ms
+Window7240d671
+keys (1245): details
+0.20ms
+HTMLElement6851d566
+keys (370): details
+10.30ms
+Navigator79fac7c4
+properties (69): 075bf375
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: unsupported
+userAgentData:
+Google Chrome 158 (158.0.8127.108)
+Linux x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 2, ram: 8, touch: 0
+ua parsed: Chrome 158
+userAgent:
+ua reduction
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Status
+network:
+battery:
+available:
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

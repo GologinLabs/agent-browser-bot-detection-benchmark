@@ -1,0 +1,213 @@
+FP ID: 68883f9375ad140b898baeeb43d66a6b975243703357ecb55a25051f22cd4821
+Fuzzy: e3e470bc6b228ac1140945c04d388d38fff5537b9f0e2efe08f0000000000000
+265.70 ms
+WebRTC
+host connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+foundation/ip:
+0000000000
+000.000.000.000
+capabilities:
+stun connection:
+candidate:0000000000 1 udp 9353978903 93549af7-47d4-485c-a57a-751a3d213876.local 56518 typ host generation 0 ufrag bk84 network-cost 999
+devices (0):
+mic, audio, webcam
+10.20ms
+Timezoned7dab170
+Eastern Standard Time
+America, New York
+-27028667038000
+300
+4.40ms
+Intl23d22f8d
+en-US
+July at Eastern Daylight Time
+American English
+21 million
+next year
+0 or 1
+one
+6.60ms
+Headlessc84e0876
+chromium: true
+25% like headless: fafdf9d1
+0% headless: 52defe05
+0% stealth: 0c019315
+platform hints:
+Arial,"Segoe UI"
+0:73:100:91:91
+
+0.40ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+219.30ms
+ServiceWorkerGlobalScope
+Worker55c4f96a
+lang/timezone:
+en-US (1 US dollar)
+America/New_York (300)
+confidence: high
+gpu:
+Google Inc. (NVIDIA)
+ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)
+userAgent:
+ua reduction
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+device:
+Windows (Win32)
+Windows 10 (64-bit)
+cores: 12, ram: 16
+userAgentData:
+Google Chrome 158 (158.0.8127.88)
+Windows 11 [19.0.0] x86_64
+74.50ms
+WebGLbff392b1
+images:25d5cd97
+pixels:50875bab
+params (78): f4b753c9
+exts (66): 209e2907
+gpu:
+confidence: high
+Google Inc. (NVIDIA)
+ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)
+0.00ms
+Screen9d83f24a
+...screen: 1920 x 1080
+....avail: 1920 x 1032
+touch: false
+depth: 24|24
+viewport:
+1381
+1365
+1350
+776
+681
+681
+browser
+landscape
+landscape-primary
+1
+31.20ms
+Canvas 2de6b3896f
+data: cb7343b0
+rendering:
+textMetrics:
+0.010083626708984376
+😀🤵‍♂️♨...▪❣❄
+41.50ms
+Fonts094c90a3
+load (12/51): Like undefined
+apps: unsupported
+"Cambria Math", "HoloLens MDL2 Assets", "Ink Free", "Javanese Text", "Leelawadee UI", "Lucida Console", "Myanmar Text", "Nirmala UI", "Segoe Fluent Icons", "Segoe MDL2 Assets", "Segoe UI Emoji", Gadugi
+
+0.02369484
+😀👨‍👩‍👧‍👦©™◼
+2.50ms
+DOMRect1d4eb14a
+elems A: 0.24583372172851561
+elems B: 0.24583372172851561
+range A: 0.24583372172851561
+range B: 0.24583372172851561
+0.023718509063720705
+😀👨‍👩‍👧‍👦©™◼
+22.70ms
+SVGRect43f113b0
+bBox: 0.0707875
+char: 0.033860069274902344
+subs: 0.027460067749023438
+text: 0.027460067749023438
+0.010394303741455078
+😀👨‍👩‍👧‍👦©™◼
+26.90ms
+Audio5143c82f
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10749435425
+time: 502.59992877283
+trap: 0.7264127540716431
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+0.40ms
+Speech4e2efd5e
+local (4): 66083cc6
+remote (0): unsupported
+lang (1): en-US
+default:
+Microsoft David - English (United States) [en-US]
+0.50ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+4.50ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: eaef5763 (v113-115)
+2.30ms
+CSS Media Queries202401c6
+@media: ff9efd09
+matchMedia: ff9efd09
+touch device: unknown
+screen query: 1920 x 1080
+5.90ms
+Computed Style0ea7e4e5
+keys (1410): 2bcab075
+system styles: 17010a2b
+0.60ms
+Mathc43a763a
+results: details
+0.50ms
+Error92b51d39
+results: details
+0.80ms
+Windowf9055f08
+keys (1236): details
+0.10ms
+HTMLElement6851d566
+keys (370): details
+4.30ms
+Navigator84eba7af
+properties (71): f54ff6ff
+dnt: null
+gpc: unsupported
+lang: en-US, en (en-US)
+mimeTypes (2): 11003d7c
+permissions (6): b02221aa
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: d5bc81ad
+userAgentData:
+Google Chrome 158 (158.0.8127.88)
+Windows 11 [19.0.0] x86_64
+device:
+Windows (Win32)
+Windows 10 (64-bit)
+cores: 12, ram: 16, touch: 0
+ua parsed: Chrome 158
+userAgent:
+ua reduction
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+appVersion:
+5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Status
+network:
+battery:
+available:
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

@@ -1,0 +1,225 @@
+FP ID: 3d01eea819f4b7d7c53d5a64115a5a1276afe4b437ab8686be103241d1a857f9
+Fuzzy: 23fd4035162d7d4f8c9948b73c141d38ff96007cafdbaff89455000000000000
+596.80 ms
+WebRTC227f8c1d
+host connection:
+candidate:3855810405 1 udp 2113937151 10.0.0.1 44052 typ host generation 0 ufrag jVoF network-cost 999
+foundation/ip:
+type & base ip: 3855810405
+ip: 10.0.0.1
+sdp capabilities: 19da0cf7
+stun connection:
+candidate:3855810405 1 udp 2113937151 10.0.0.1 44052 typ host generation 0 ufrag jVoF network-cost 999
+devices (0):
+blocked
+10.60ms
+Timezoneaeaa9c59
+Coordinated Universal Time
+UTC
+-27028684800000
+0
+7.10ms
+Intl3ba47749
+en-US
+July at Coordinated Universal Time
+American English
+21 million
+next year
+0 or 1
+one
+5.80ms
+Headless1c028dae
+chromium: true
+56% like headless: 668b4d6e
+100% headless: 44172120
+0% stealth: 0c019315
+platform hints:
+Arial
+0:73:100:91:91
+
+0.70ms
+Resistanceeb6b354a
+privacy: unknown
+security: unknown
+mode: unknown
+extension: unknown
+278.10ms
+ServiceWorkerGlobalScope
+Workerd05cd393
+lang/timezone:
+en-US (1 US dollar)
+UTC (0)
+confidence: moderate
+gpu:
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+userAgent:
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 2
+userAgentData:
+Chromium 152 (152.0.7977.64)
+Linux x86_64
+103.10ms
+WebGLf4df38cd
+images:25d5cd97
+pixels:50875bab
+params (78): 8f47f65c
+exts (64): d3e8ebec
+gpu:
+confidence: moderate
+Google Inc. (Google)
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+0.10ms
+Screenb0313e03
+...screen: 800 x 600
+....avail: 800 x 600
+touch: false
+depth: 24|24
+viewport:
+780
+780
+780
+580
+493
+493
+browser
+landscape
+landscape-primary
+1
+35.20ms
+Canvas 2d942075aa
+data: dbde59f8
+rendering:
+textMetrics:
+0.014635898437500001
+😀☺🤵‍♂️...✌☝☯
+87.10ms
+Fontsbd2cb56e
+load (5/51): Like undefined
+apps: unsupported
+"DejaVu Sans", "Liberation Mono", "Noto Color Emoji", KACSTOffice, Roboto
+
+0.071540624
+😀☺🤵‍♂️...⚕◼☝
+3.30ms
+DOMRectde9b3585
+elems A: 0.26037227672485364
+elems B: 0.26037227672485364
+range A: 0.26037227672485364
+range B: 0.26037227672485364
+0.07161210815429687
+😀☺🤵‍♂️...⚕◼☝
+9.20ms
+SVGRectce334114
+bBox: 0.0710953125
+char: 0.032144593811035155
+subs: 0.02084948425292969
+text: 0.02084948425292969
+0.029127153091430668
+😀☺🤵‍♂️...⚕◼☝
+38.50ms
+Audio5143c82f
+sum: 124.04347776696522
+gain: -20.538288116455078
+freq: 164539.10749435425
+time: 502.59992877283
+trap: 0.21469213703142076
+unique: 4735
+data:f5d91537
+copy:f5d91537
+values: dfc44fc6
+Speech
+local (0): blocked
+remote (0): blocked
+lang (0): blocked
+default:
+blocked
+0.60ms
+Mediad0ec3aa6
+mimes (10/12): 91101bd8
+3.60ms
+Features: 113-115+
+JS/DOM: df08a511 (v114-115)
+CSS: 379baeb6 (v114-115)
+Window: 0204af79 (v113-115)
+3.50ms
+CSS Media Queriescb597810
+@media: 15a21ebb
+matchMedia: 15a21ebb
+touch device: unknown
+screen query: 800 x 600
+6.20ms
+Computed Style27ccc2d3
+keys (1402): 8063b241
+system styles: 8d98ebe8
+0.40ms
+Mathc43a763a
+results: details
+0.40ms
+Error92b51d39
+results: details
+0.70ms
+Window05f6dc62
+keys (1162): details
+0.10ms
+HTMLElement1b5e16d3
+keys (346): details
+8.30ms
+Navigatorbba5290a
+properties (78): 6cb9aa47
+dnt: null
+gpc: unsupported
+lang: en-US (en-US)
+mimeTypes (2): 11003d7c
+permissions (7): 0531af0d
+plugins (5): 6488a554
+vendor: Google Inc.
+webgpu: unsupported
+userAgentData:
+Chromium 152 (152.0.7977.64)
+Linux x86_64
+device:
+Linux (Linux x86_64)
+Linux x86_64
+cores: 4, ram: 2, touch: 0
+ua parsed: Chrome 152
+userAgent:
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36
+appVersion:
+5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36
+Statusa8029717
+network:
+rtt: 250, downlink: 1.75
+effectiveType: 4g
+saveData: false
+battery:
+level: 100%
+charging: true
+charge time: fully charged
+discharge time: charging
+available:
+storage: 6GB
+[6442450944]
+memory: 1.35GB
+[1453588480]
+timing res:
+0.09999999403953552
+0.10000002384185791
+stack: 17843
+Tests
+Workers
+Iframes
+Fonts
+Timezone
+Window Version
+Screen
+Prototype
+DOMRect
+Emojis
+Math
+Machine
+Chrome Extensions
+JS Proxy

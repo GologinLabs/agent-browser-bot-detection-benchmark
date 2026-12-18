@@ -1,0 +1,46 @@
+run,page,ok,value_pct,verdict,fp_id,notes,latency_s,error
+0,creepjs,True,67.0,headless=33% headless_undetected=67% like_headless=50% stealth=0%,6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301,no trust score shown on page,8.4,
+0,browserscan,True,94.11764705882354,Robot,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,15.2,
+0,pixelscan,True,75.0,3/4 clear; page: bot behavior detected,,"clear_checks=3/4; observed_checks=4/4; flagged=['Webdriver']; detected_items=['Webdriver', 'NavigatorWebdriver']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Clear(2), User Agent=Clear(5)",35.0,
+0,sannysoft,True,90.3225806451613,failed=3 passed=28,,"WebDriver
+(New); WebGL Vendor; WebGL Renderer",20.6,
+0,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:45:19.361Z"",""error-codes"":[],'",43.1,
+0,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",11.9,
+1,creepjs,True,67.0,headless=33% headless_undetected=67% like_headless=50% stealth=0%,6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301,no trust score shown on page,9.6,
+1,browserscan,True,94.11764705882354,Robot,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,15.3,
+1,pixelscan,True,75.0,3/4 clear; page: bot behavior detected,,"clear_checks=3/4; observed_checks=4/4; flagged=['Webdriver']; detected_items=['Webdriver', 'NavigatorWebdriver']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Clear(2), User Agent=Clear(5)",26.7,
+1,sannysoft,True,90.3225806451613,failed=3 passed=28,,"WebDriver
+(New); WebGL Vendor; WebGL Renderer",15.8,
+1,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:47:26.615Z"",""error-codes"":[],'",42.6,
+1,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",11.5,
+2,creepjs,True,67.0,headless=33% headless_undetected=67% like_headless=50% stealth=0%,6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301,no trust score shown on page,10.2,
+2,browserscan,True,94.11764705882354,Robot,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,15.1,
+2,pixelscan,True,75.0,3/4 clear; page: bot behavior detected,,"clear_checks=3/4; observed_checks=4/4; flagged=['Webdriver']; detected_items=['Webdriver', 'NavigatorWebdriver']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Clear(2), User Agent=Clear(5)",26.7,
+2,sannysoft,True,90.3225806451613,failed=3 passed=28,,"WebDriver
+(New); WebGL Vendor; WebGL Renderer",15.9,
+2,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:49:33.531Z"",""error-codes"":[],'",42.8,
+2,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",11.6,
+3,creepjs,True,67.0,headless=33% headless_undetected=67% like_headless=50% stealth=0%,6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301,no trust score shown on page,9.6,
+3,browserscan,True,94.11764705882354,Robot,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,15.2,
+3,pixelscan,True,75.0,3/4 clear; page: bot behavior detected,,"clear_checks=3/4; observed_checks=4/4; flagged=['Webdriver']; detected_items=['Webdriver', 'NavigatorWebdriver']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Clear(2), User Agent=Clear(5)",27.5,
+3,sannysoft,True,90.3225806451613,failed=3 passed=28,,"WebDriver
+(New); WebGL Vendor; WebGL Renderer",15.8,
+3,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:51:40.798Z"",""error-codes"":[],'",41.9,
+3,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",12.0,
+4,creepjs,True,67.0,headless=33% headless_undetected=67% like_headless=50% stealth=0%,6d36c6895f4ae8759e7b16204f8f47d921e4aecf1ce90b72941fea48bbe8f301,no trust score shown on page,10.2,
+4,browserscan,True,94.11764705882354,Robot,,normal_checks=16/17; flagged=['WebDriver']; CDP=Normal; DevTool=Normal,15.3,
+4,pixelscan,True,75.0,3/4 clear; page: bot behavior detected,,"clear_checks=3/4; observed_checks=4/4; flagged=['Webdriver']; detected_items=['Webdriver', 'NavigatorWebdriver']; Navigator=Clear(73), Webdriver=Detected(37), CDP=Clear(2), User Agent=Clear(5)",26.6,
+4,sannysoft,True,90.3225806451613,failed=3 passed=28,,"WebDriver
+(New); WebGL Vendor; WebGL Renderer",18.7,
+4,turnstile,True,66.66666666666667,fields=N captcha=Y submit=Y,,"inputs=[('', 'text'), ('', 'password')] user_ok=True pw_ok=False  pw:TimeoutError: locator.fill: Timeout 8000ms exceeded.
+Call log:
+  - waiting for l | token='XXXX.DUMMY.TOKEN.XXXX' widget_iframe=True needed_click=False | after_url=https://demo.turnstile.workers.dev/handler after_text='Turnstile token successfuly validated. \n{""challenge_ts"":""2026-12-07T08:53:48.553Z"",""error-codes"":[],'",40.5,
+4,recaptcha_v3,True,90.0,,,"""action"": ""examples/v3scores""",11.7,

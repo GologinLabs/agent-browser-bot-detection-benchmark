@@ -1,0 +1,132 @@
+Intoli.com tests + additions
+Test Name	Result
+User Agent
+(Old)
+	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+WebDriver
+(New)
+	missing (passed)
+WebDriver Advanced	passed
+Chrome
+(New)
+	present (passed)
+Permissions
+(New)
+	prompt
+Plugins Length
+(Old)
+	5
+Plugins is of type PluginArray	passed
+Languages
+(Old)
+	en-US,en
+WebGL Vendor	Google Inc. (Apple)
+WebGL Renderer	ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)
+Broken Image Dimensions	16x16
+Fingerprint Scanner tests
+PHANTOM_UA	ok	
+{
+     "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+}
+
+PHANTOM_PROPERTIES	ok	
+{
+     "attributesFound": [
+          false,
+          false,
+          false
+     ]
+}
+
+PHANTOM_ETSL	ok	
+{
+     "etsl": 33
+}
+
+PHANTOM_LANGUAGE	ok	
+{
+     "languages": [
+          "en-US",
+          "en"
+     ]
+}
+
+PHANTOM_WEBSOCKET	ok	
+{}
+
+MQ_SCREEN	ok	
+{}
+
+PHANTOM_OVERFLOW	ok	
+{
+     "depth": 17461,
+     "errorMessage": "Maximum call stack size exceeded",
+     "errorName": "RangeError",
+     "errorStacklength": 846
+}
+
+PHANTOM_WINDOW_HEIGHT	ok	
+{
+     "wInnerHeight": 770,
+     "wOuterHeight": 857,
+     "wOuterWidth": 1512,
+     "wInnerWidth": 1512,
+     "wScreenX": 0,
+     "wPageXOffset": 0,
+     "wPageYOffset": 0,
+     "cWidth": 1481,
+     "cHeight": 1599,
+     "sWidth": 1512,
+     "sHeight": 982,
+     "sAvailWidth": 1512,
+     "sAvailHeight": 950,
+     "sColorDepth": 30,
+     "sPixelDepth": 30,
+     "wDevicePixelRatio": 2
+}
+
+HEADCHR_UA	ok	
+{
+     "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+}
+
+HEADCHR_CHROME_OBJ	ok	
+{}
+
+HEADCHR_PERMISSIONS	ok	
+{}
+
+HEADCHR_PLUGINS	ok	
+{
+     "plugins": [
+          "PDF Viewer::Portable Document Format::internal-pdf-viewer::__application/pdf~pdf~Portable Document Format,text/pdf~pdf~Portable Document Format",
+          "Chrome PDF Viewer::Portable Document Format::internal-pdf-viewer::__application/pdf~pdf~Portable Document Format,text/pdf~pdf~Portable Document Format",
+          "Chromium PDF Viewer::Portable Document Format::internal-pdf-viewer::__application/pdf~pdf~Portable Document Format,text/pdf~pdf~Portable Document Format",
+          "Microsoft Edge PDF Viewer::Portable Document Format::internal-pdf-viewer::__application/pdf~pdf~Portable Document Format,text/pdf~pdf~Portable Document Format",
+          "WebKit built-in PDF::Portable Document Format::internal-pdf-viewer::__application/pdf~pdf~Portable Document Format,text/pdf~pdf~Portable Document Format"
+     ]
+}
+
+HEADCHR_IFRAME	ok	
+{}
+
+CHR_DEBUG_TOOLS	ok	
+{}
+
+SELENIUM_DRIVER	ok	
+{
+     "attributesFound": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,

@@ -1,0 +1,31 @@
+run,page,ok,value_pct,verdict,fp_id,notes,latency_s,error
+0,creepjs,False,,,,,4.5,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://abrahamjuliot.github.io/creepjs/) is restricted by Bright Data compliance rules. To 
+0,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,6.6,
+0,pixelscan,False,,,,,20.4,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://pixelscan.net/bot-check) is restricted by Bright Data compliance rules. To request a
+0,sannysoft,False,,,,,18.4,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://bot.sannysoft.com/) is restricted by Bright Data compliance rules. To request access
+0,turnstile,False,,,,,27.6,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+0,recaptcha_v3,False,,,,,16.6,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+1,creepjs,False,,,,,4.2,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://abrahamjuliot.github.io/creepjs/) is restricted by Bright Data compliance rules. To 
+1,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,8.1,
+1,pixelscan,False,,,,,21.7,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://pixelscan.net/bot-check) is restricted by Bright Data compliance rules. To request a
+1,sannysoft,False,,,,,17.1,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://bot.sannysoft.com/) is restricted by Bright Data compliance rules. To request access
+1,turnstile,False,,,,,21.1,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+1,recaptcha_v3,False,,,,,16.3,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+2,creepjs,False,,,,,3.6,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://abrahamjuliot.github.io/creepjs/) is restricted by Bright Data compliance rules. To 
+2,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,6.4,
+2,pixelscan,False,,,,,35.4,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://pixelscan.net/bot-check) is restricted by Bright Data compliance rules. To request a
+2,sannysoft,False,,,,,16.8,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://bot.sannysoft.com/) is restricted by Bright Data compliance rules. To request access
+2,turnstile,False,,,,,20.9,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+2,recaptcha_v3,False,,,,,19.9,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+3,creepjs,False,,,,,5.3,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://abrahamjuliot.github.io/creepjs/) is restricted by Bright Data compliance rules. To 
+3,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,7.8,
+3,pixelscan,False,,,,,22.3,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://pixelscan.net/bot-check) is restricted by Bright Data compliance rules. To request a
+3,sannysoft,False,,,,,16.8,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://bot.sannysoft.com/) is restricted by Bright Data compliance rules. To request access
+3,turnstile,False,,,,,15.7,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+3,recaptcha_v3,False,,,,,23.6,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+4,creepjs,False,,,,,3.4,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://abrahamjuliot.github.io/creepjs/) is restricted by Bright Data compliance rules. To 
+4,browserscan,True,100.0,Normal,,normal_checks=17/17; flagged=[]; CDP=Normal; DevTool=Normal,11.8,
+4,pixelscan,False,,,,,20.1,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://pixelscan.net/bot-check) is restricted by Bright Data compliance rules. To request a
+4,sannysoft,False,,,,,13.3,navigation failed: Page.goto: Protocol error (Page.navigate): Requested URL (https://bot.sannysoft.com/) is restricted by Bright Data compliance rules. To request access
+4,turnstile,False,,,,,16.1,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
+4,recaptcha_v3,False,,,,,13.5,navigation failed: Page.goto: Protocol error (Page.navigate): Page.navigate domain limit reached (navigate_domains_limit). Learn more: https://docs.brightdata.com/produc
